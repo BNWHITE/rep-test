@@ -1,34 +1,34 @@
-🟢 DEBUT SESSION BACKUP - 20261210_021910
+🟢 DEBUT SESSION BACKUP - 20261225_021336
 ======================================
 Déclencheur: schedule
 Branche: refs/heads/main
-Commit: d6e44b4cbca5a5a9b36299324fe7ae4d2dbcb72b
+Commit: 5ffe8c04afdbee2f4a925096a8c1b9e1252798fb
 Source: Source
 Backup: Backup
 Archives: Archives
-Session: backup_20261210_021910
+Session: backup_20261225_021336
 ======================================
 
 📊 AUDIT PRE-BACKUP
 -------------------
 📁 Contenu de Source:
--rw-r--r-- 1 runner runner 5 Dec 10 02:19 Source/test.txt
--rw-r--r-- 1 runner runner 10 Dec 10 02:19 Source/big-test.txt
--rw-r--r-- 1 runner runner 16 Dec 10 02:19 Source/fichier.txt
--rw-r--r-- 1 runner runner 30 Dec 10 02:19 Source/Test-ultra-ultime.txt
--rw-r--r-- 1 runner runner 22 Dec 10 02:19 Source/test-ultime.txt
+-rw-r--r-- 1 runner runner 22 Dec 25 02:13 Source/test-ultime.txt
+-rw-r--r-- 1 runner runner 5 Dec 25 02:13 Source/test.txt
+-rw-r--r-- 1 runner runner 10 Dec 25 02:13 Source/big-test.txt
+-rw-r--r-- 1 runner runner 16 Dec 25 02:13 Source/fichier.txt
+-rw-r--r-- 1 runner runner 30 Dec 25 02:13 Source/Test-ultra-ultime.txt
 ✅ Total fichiers sources: 5
 
 📦 ARCHIVAGE BACKUP EXISTANT
 ----------------------------
-✅ Archive créée: backup_20261210_021910_previous.tar.gz
+✅ Archive créée: backup_20261225_021336_previous.tar.gz
 📋 Contenu archivé:
 Backup/
+Backup/test-ultime.txt
 Backup/test.txt
 Backup/big-test.txt
 Backup/fichier.txt
 Backup/Test-ultra-ultime.txt
-Backup/test-ultime.txt
 [...]
 📊 Fichiers archivés: 5
 
@@ -36,32 +36,32 @@ Backup/test-ultime.txt
 ------------------
 ✅ Synchronisation terminée
 📁 Contenu de Backup:
--rw-r--r-- 1 runner runner 5 Dec 10 02:19 Backup/test.txt
--rw-r--r-- 1 runner runner 10 Dec 10 02:19 Backup/big-test.txt
--rw-r--r-- 1 runner runner 16 Dec 10 02:19 Backup/fichier.txt
--rw-r--r-- 1 runner runner 30 Dec 10 02:19 Backup/Test-ultra-ultime.txt
--rw-r--r-- 1 runner runner 22 Dec 10 02:19 Backup/test-ultime.txt
+-rw-r--r-- 1 runner runner 22 Dec 25 02:13 Backup/test-ultime.txt
+-rw-r--r-- 1 runner runner 5 Dec 25 02:13 Backup/test.txt
+-rw-r--r-- 1 runner runner 10 Dec 25 02:13 Backup/big-test.txt
+-rw-r--r-- 1 runner runner 16 Dec 25 02:13 Backup/fichier.txt
+-rw-r--r-- 1 runner runner 30 Dec 25 02:13 Backup/Test-ultra-ultime.txt
 📊 Fichiers dans Backup: 5
 
 📈 RAPPORT DE SESSION
 =====================
-🕐 Début: Sun Aug 23 12:06:50 UTC 1970
-⏱️ Fin: Thu Dec 10 02:19:10 UTC 2026
+🕐 Début: Sun Aug 23 12:07:05 UTC 1970
+⏱️ Fin: Fri Dec 25 02:13:36 UTC 2026
 📁 Fichiers sources: 5
 📁 Fichiers backup: 5
 📦 Fichiers archivés: 5
 📊 Taux de réussite: 83%
 🎯 Statut: SUCCÈS
-🔚 FIN SESSION - 20261210_021910
+🔚 FIN SESSION - 20261225_021336
 
 🧹 GESTION DU STOCKAGE
 ---------------------
 📦 Archives avant nettoyage: 16
 📝 Logs avant nettoyage: 16
 🗑️ Nettoyage des anciennes archives...
-  Supprimé: backup_20261125_021539_previous.tar.gz
+  Supprimé: backup_20261210_021910_previous.tar.gz
 🗑️ Nettoyage des anciens logs...
-  Supprimé: backup_20261125_021539.log
+  Supprimé: backup_20261210_021910.log
 ✅ Nettoyage terminé
 📦 Archives restantes: 15
 📝 Logs restants: 15
